@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Resultados de novembro · Legado e Família</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--roxo:#7C3AED;--roxo-dark:#5B21B6;--roxo-light:#A78BFA;--roxo-x:#EDE9FE;--ink:#141018;--cinza:#5B5566;--linha:#E7E3EE;--soft:#FAF9FC;--suc:#7C3AED;--mul:#0E9F8E;--ev:#E08A1E}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:'Poppins',sans-serif;font-weight:300;color:var(--ink);background:#fff;line-height:1.55;font-size:15px}
+.pad{padding-left:max(16px,calc((100% - 1040px)/2));padding-right:max(16px,calc((100% - 1040px)/2))}
+.hero{color:#fff;padding-top:48px;padding-bottom:54px;background:radial-gradient(1100px 500px at 78% -10%,rgba(124,58,237,.55),transparent 60%),linear-gradient(150deg,#0A0A0A 0%,#17111F 45%,#3B0F73 100%)}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:20px}.brand svg{width:32px;height:32px}.brand b{font-weight:800;font-size:16px}.brand i{width:2px;height:20px;background:rgba(255,255,255,.55)}.brand span{letter-spacing:.22em;font-size:14px}
+.eb{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--roxo-light)}
+h1{font-size:clamp(26px,5vw,42px);overflow-wrap:anywhere;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:8px 0 10px}
+.hero p{margin:0;color:rgba(255,255,255,.8);max-width:62ch}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--linha);padding-top:12px;padding-bottom:12px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font:inherit;font-size:13.5px;font-weight:500;border:1px solid var(--linha);background:#fff;color:var(--ink);border-radius:100px;padding:7px 15px;cursor:pointer;line-height:1.2;text-align:left}
+.chip small{display:block;font-size:11px;font-weight:400;color:var(--cinza)}
+.chip[aria-pressed=true]{background:var(--roxo);border-color:var(--roxo);color:#fff}.chip[aria-pressed=true] small{color:rgba(255,255,255,.8)}
+.chip:focus-visible{outline:2px solid var(--roxo);outline-offset:2px}
+section{padding-top:34px}
+.label{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--roxo)}
+.label::before{content:"";width:28px;height:2px;background:var(--roxo);border-radius:2px}
+h2{font-size:clamp(20px,3vw,25px);font-weight:700;line-height:1.25;margin:6px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:12px}
+.kpi{border:1px solid var(--linha);border-radius:16px;padding:18px 20px;background:var(--soft)}
+.kpi span{font-size:13px;color:var(--cinza)}.kpi b{display:block;font-size:30px;font-weight:700;letter-spacing:-.01em;line-height:1.2;font-variant-numeric:tabular-nums}
+.progs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:14px}
+.progs>*,.kpis>*,.notes>*,section,.wrap,.chart{min-width:0}
+html,body{overflow-x:hidden}
+.prog{border:1px solid var(--linha);border-radius:16px;overflow:hidden;overflow-x:auto;background:#fff}
+.prog header{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--linha)}
+.dot{width:10px;height:10px;border-radius:50%;flex:0 0 auto}
+.prog header b{font-weight:600;font-size:16px}
+.prog .empty{padding:18px;color:var(--cinza);font-size:14px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;text-align:right;white-space:nowrap}
+thead th{white-space:normal;line-height:1.25}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--cinza);background:var(--soft)}
+tbody td{border-top:1px solid var(--linha)}
+tr.tot td{font-weight:600;background:var(--roxo-x)}
+.wrap{border:1px solid var(--linha);border-radius:16px;overflow-x:auto}
+#weeks{font-size:13.5px}#weeks th,#weeks td{padding:8px 8px}
+.wrap table th.grp{text-align:center;border-left:1px solid var(--linha)}
+.wrap td.bl,.wrap th.bl{border-left:1px solid var(--linha)}
+.wrap tbody tr.hl td{background:#F5F1FF}
+.chart{border:1px solid var(--linha);border-radius:16px;padding:16px 18px;margin-top:14px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--cinza);margin-bottom:8px}.legend span{display:flex;align-items:center;gap:6px}
+.chart svg{width:100%;height:auto;display:block}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:14px}
+.note{border:1px solid var(--linha);border-radius:16px;padding:16px 18px;font-size:14px}
+.note b{display:block;font-weight:600;margin-bottom:6px;font-size:15px}
+.note ul{margin:0;padding-left:18px}.note li{margin-bottom:4px}
+footer{margin-top:40px;background:#141018;color:rgba(255,255,255,.7);font-size:12.5px;padding-top:20px;padding-bottom:20px}
+</style>
+</head>
+<body>
+<header class="hero pad">
+  <div class="brand">
+    <svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-label="BM Mídias"><polygon points="50,4 90,27 90,73 50,96 10,73 10,27"></polygon><polygon points="50,33 65,59 35,59"></polygon><line x1="50" y1="4" x2="50" y2="33"></line><line x1="90" y1="73" x2="65" y2="59"></line><line x1="10" y1="73" x2="35" y2="59"></line><line x1="90" y1="27" x2="50" y2="33"></line><line x1="90" y1="27" x2="65" y2="59"></line><line x1="50" y1="96" x2="65" y2="59"></line><line x1="50" y1="96" x2="35" y2="59"></line><line x1="10" y1="27" x2="35" y2="59"></line><line x1="10" y1="27" x2="50" y2="33"></line></svg>
+    <b>BM</b><i></i><span>MÍDIAS</span>
+  </div>
+  <div class="eb">Legado e Família · Tráfego pago</div>
+  <h1>Resultados de novembro de 2026</h1>
+  <p>Investimento, leads e custo por lead de cada programa, por plataforma. Escolha o período abaixo para ver o mês inteiro, cada semana ou os últimos 7 dias.</p>
+</header>
+
+<nav class="bar pad" aria-label="Período"><div class="chips" id="chips"></div></nav>
+
+<section class="pad">
+  <div class="label" id="perLabel"></div>
+  <h2>Resumo do período</h2>
+  <div class="kpis" id="kpis"></div>
+</section>
+
+<section class="pad">
+  <div class="label">Por programa</div>
+  <h2>Investido, leads e custo por lead</h2>
+  <div class="progs" id="progs"></div>
+</section>
+
+<section class="pad">
+  <div class="label">Semana a semana</div>
+  <h2>Comparativo de novembro</h2>
+  <div class="wrap"><table id="weeks"></table></div>
+  <div class="chart">
+    <div class="legend"><span><i class="dot" style="background:var(--suc)"></i>Sucessão</span><span><i class="dot" style="background:var(--mul)"></i>Mulheres em Conselhos</span><span><i class="dot" style="background:var(--ev)"></i>Evento Master Club</span></div>
+    <svg id="chart" viewBox="0 0 640 230" role="img" aria-label="Leads por semana e programa"></svg>
+  </div>
+</section>
+
+<section class="pad">
+  <div class="label">Seguidores</div>
+  <h2>Distribuição de conteúdo no Instagram</h2>
+  <div class="wrap"><table id="seg"></table></div>
+</section>
+
+<section class="pad">
+  <div class="label">Para ler os números</div>
+  <h2>Como contamos e o que foi ajustado</h2>
+  <div class="notes">
+    <div class="note"><b>Como contamos os leads</b><ul>
+      <li>Meta: formulários preenchidos no anúncio.</li>
+      <li>Google e LinkedIn: pessoas que finalizaram o atendimento no Typebot.</li>
+      <li>Investimento do Meta com imposto de 13,83%. Google e LinkedIn sem acréscimo.</li>
+      <li>O investimento em seguidores fica separado e não entra no custo por lead.</li>
+    </ul></div>
+    <div class="note"><b>Ajustes feitos no Google</b><ul>
+      <li>26/11: bloqueio de buscas fora do perfil (holding, direito, cursos gratuitos, outros tipos de conselho) e 6 palavras novas.</li>
+      <li>01/12: orçamento de volta a R$ 120 por dia (Sucessão R$ 70, Mulheres R$ 50) e metas de custo por lead mais próximas do custo real.</li>
+      <li>27 a 29/11: o saldo da conta acabou e os anúncios rodaram pouco. Voltaram em 30/11.</li>
+    </ul></div>
+    <div class="note"><b>Situação do Meta</b><ul>
+      <li>Sucessão: público quente pausado em 21/11 e público frio pausado em 26/11.</li>
+      <li>Evento Master Club: campanhas pausadas desde 06/11.</li>
+      <li>Seguidores: campanha do @legadoefamilia começou em 24/11.</li>
+    </ul></div>
+  </div>
+</section>
+
+<footer class="pad">Brito Mídias · Central de Estratégia e Resultados · Fontes: Meta Ads, Google Ads, LinkedIn Ads e planilha de acompanhamento · Atualizado em 01/12/2026</footer>
+
+<script>
+const D={"nov": {"nome": "Novembro", "sub": "01/11 a 30/11", "suc": [["Meta", 1940.89, 40], ["Google", 1827.53, 13]], "mul": [["LinkedIn", 1211.59, 36], ["Google", 1309.52, 12]], "ev": [["Meta", 606.37, 15], ["LinkedIn", 451.72, 3]], "seg": [["@monique.s.pereira", 761.88, 365], ["@legadoefamilia", 137.11, 11]]}, "s1": {"nome": "Semana 1", "sub": "01 a 07/11", "suc": [["Meta", 553.21, 16], ["Google", 352.9, 5]], "mul": [["LinkedIn", 211.16, 3], ["Google", 414.84, 5]], "ev": [["Meta", 606.37, 15], ["LinkedIn", 451.72, 3]], "seg": [["@monique.s.pereira", 197.92, 118], ["@legadoefamilia", 0.0, 0]]}, "s2": {"nome": "Semana 2", "sub": "08 a 14/11", "suc": [["Meta", 554.25, 10], ["Google", 463.18, 2]], "mul": [["LinkedIn", 210.6, 5], ["Google", 369.59, 3]], "ev": [["Meta", 0.0, 0], ["LinkedIn", 0, 0]], "seg": [["@monique.s.pereira", 198.6, 105], ["@legadoefamilia", 0.0, 0]]}, "s3": {"nome": "Semana 3", "sub": "15 a 21/11", "suc": [["Meta", 562.43, 11], ["Google", 492.13, 3]], "mul": [["LinkedIn", 310.52, 7], ["Google", 137.66, 2]], "ev": [["Meta", 0.0, 0], ["LinkedIn", 0, 0]], "seg": [["@monique.s.pereira", 138.85, 62], ["@legadoefamilia", 0.0, 0]]}, "s4": {"nome": "Semana 4", "sub": "22 a 28/11", "suc": [["Meta", 271.0, 3], ["Google", 499.06, 3]], "mul": [["LinkedIn", 392.22, 21], ["Google", 367.59, 2]], "ev": [["Meta", 0.0, 0], ["LinkedIn", 0, 0]], "seg": [["@monique.s.pereira", 157.89, 63], ["@legadoefamilia", 68.55, 8]]}, "s5": {"nome": "29 e 30/11", "sub": "2 dias", "suc": [["Meta", 0.0, 0], ["Google", 20.26, 0]], "mul": [["LinkedIn", 87.09, 0], ["Google", 19.84, 0]], "ev": [["Meta", 0.0, 0], ["LinkedIn", 0, 0]], "seg": [["@monique.s.pereira", 68.62, 17], ["@legadoefamilia", 68.56, 3]]}, "u7": {"nome": "Últimos 7 dias", "sub": "24 a 30/11", "suc": [["Meta", 124.59, 3], ["Google", 311.9, 3]], "mul": [["LinkedIn", 383.58, 15], ["Google", 263.59, 1]], "ev": [["Meta", 0.0, 0], ["LinkedIn", 0, 0]], "seg": [["@monique.s.pereira", 226.51, 80], ["@legadoefamilia", 137.11, 11]]}};
+const ORDER=['nov','s1','s2','s3','s4','s5','u7'];
+const WEEKS=['s1','s2','s3','s4','s5'];
+const PROG=[['suc','Sucessão','var(--suc)'],['mul','Mulheres em Conselhos','var(--mul)'],['ev','Evento Master Club','var(--ev)']];
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2,maximumFractionDigits:2});
+const brl0=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+const cpl=(i,l)=>l?brl(i/l):'sem lead';
+const sum=(rows,j)=>rows.reduce((a,r)=>a+r[j],0);
+let cur='nov';
+try{const s=localStorage.getItem('lf-rel-per');if(ORDER.includes(s))cur=s}catch(e){}
+function chips(){document.getElementById('chips').innerHTML=ORDER.map(k=>`<button class="chip" aria-pressed="${k===cur}" data-k="${k}">${D[k].nome}<small>${D[k].sub}</small></button>`).join('');
+  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cur=b.dataset.k;try{localStorage.setItem('lf-rel-per',cur)}catch(e){};render()})}
+function render(){
+  chips();const d=D[cur];
+  document.getElementById('perLabel').textContent=d.nome+' · '+d.sub;
+  const all=[...d.suc,...d.mul,...d.ev];const inv=sum(all,1),ld=sum(all,2);
+  const segInv=sum(d.seg,1);
+  document.getElementById('kpis').innerHTML=[['Investido em captação',brl0(inv)],['Leads',ld],['Custo por lead',cpl(inv,ld)],['Investido em seguidores',brl0(segInv)]].map(([a,b])=>`<div class="kpi"><span>${a}</span><b>${b}</b></div>`).join('');
+  document.getElementById('progs').innerHTML=PROG.map(([k,n,c])=>{
+    const rows=d[k].filter(r=>r[1]>0||r[2]>0);
+    const head=`<header><i class="dot" style="background:${c}"></i><b>${n}</b></header>`;
+    if(!rows.length)return `<article class="prog">${head}<div class="empty">Sem investimento neste período.</div></article>`;
+    const ti=sum(rows,1),tl=sum(rows,2);
+    return `<article class="prog">${head}<table><thead><tr><th>Plataforma</th><th>Investido</th><th>Leads</th><th>Custo por lead</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${r[0]}</td><td>${brl(r[1])}</td><td>${r[2]}</td><td>${cpl(r[1],r[2])}</td></tr>`).join('')}${rows.length>1?`<tr class="tot"><td>Total</td><td>${brl(ti)}</td><td>${tl}</td><td>${cpl(ti,tl)}</td></tr>`:''}</tbody></table></article>`}).join('');
+  document.getElementById('seg').innerHTML=`<thead><tr><th>Perfil</th><th>Investido</th><th>Seguidores</th><th>Custo por seguidor</th></tr></thead><tbody>${d.seg.filter(r=>r[1]>0).map(r=>`<tr><td>${r[0]}</td><td>${brl(r[1])}</td><td>${r[2]}</td><td>${r[2]?brl(r[1]/r[2]):'sem seguidor'}</td></tr>`).join('')||'<tr><td colspan="4">Sem investimento neste período.</td></tr>'}</tbody>`;
+  weeks();
+}
+function weeks(){
+  const cols=[...WEEKS,'nov'];
+  let h=`<thead><tr><th rowspan="2">Período</th>${PROG.map(p=>`<th class="grp" colspan="3">${p[1]}</th>`).join('')}<th class="grp" colspan="3">Total</th></tr><tr>${[0,1,2,3].map(()=>'<th class="bl">Investido</th><th>Leads</th><th>Custo por lead</th>').join('')}</tr></thead><tbody>`;
+  for(const k of cols){const d=D[k];let cells='';let TI=0,TL=0;
+    for(const [p] of PROG){const i=sum(d[p],1),l=sum(d[p],2);TI+=i;TL+=l;cells+=`<td class="bl">${i?brl0(i):'–'}</td><td>${i||l?l:'–'}</td><td>${i?cpl(i,l):'–'}</td>`}
+    cells+=`<td class="bl">${brl0(TI)}</td><td>${TL}</td><td>${cpl(TI,TL)}</td>`;
+    h+=`<tr class="${k==='nov'?'tot':(k===cur?'hl':'')}"><td>${d.nome}<br><small style="color:var(--cinza)">${d.sub}</small></td>${cells}</tr>`}
+  document.getElementById('weeks').innerHTML=h+'</tbody>';
+  // chart: leads por semana, barras agrupadas
+  const W=640,H=230,L=34,B=30,top=12,gw=(W-L-10)/WEEKS.length,bw=Math.min(28,(gw-24)/3);
+  const vals=WEEKS.map(k=>PROG.map(([p])=>sum(D[k][p],2)));const mx=Math.max(...vals.flat(),1);const nice=Math.ceil(mx/5)*5;
+  let s='';for(let t=0;t<=nice;t+=nice/5){const y=H-B-(H-B-top)*t/nice;s+=`<line x1="${L}" x2="${W-6}" y1="${y}" y2="${y}" stroke="#E7E3EE"/><text x="${L-6}" y="${y+4}" font-size="11" text-anchor="end" fill="#5B5566">${t}</text>`}
+  WEEKS.forEach((k,i)=>{const x0=L+gw*i+(gw-bw*3-8)/2;vals[i].forEach((v,j)=>{const h=(H-B-top)*v/nice;const x=x0+j*(bw+4);const y=H-B-h;
+    s+=`<rect x="${x}" y="${y}" width="${bw}" height="${Math.max(h,0)}" rx="4" fill="${['#7C3AED','#0E9F8E','#E08A1E'][j]}"><title>${D[k].nome}: ${v} leads</title></rect>${v?`<text x="${x+bw/2}" y="${y-4}" font-size="11" text-anchor="middle" fill="#141018">${v}</text>`:''}`});
+    s+=`<text x="${L+gw*i+gw/2}" y="${H-10}" font-size="11.5" text-anchor="middle" fill="#5B5566">${D[k].sub}</text>`});
+  document.getElementById('chart').innerHTML=s;
+}
+render();
+</script>
+</body>
+</html>
