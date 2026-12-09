@@ -156,6 +156,46 @@ footer img{height:30px;opacity:.85}
   .photo{max-width:420px}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.dot{animation:none}html{scroll-behavior:auto}}
+
+/* v2 */
+h1{font-size:clamp(32px,3.9vw,50px);margin:20px 0 18px}
+.lead{font-size:18px}
+.hero{padding:56px 0 72px}
+.hero-grid{grid-template-columns:1.05fr .95fr;gap:48px}
+.facts{grid-template-columns:repeat(2,auto);margin:28px 0 26px}
+.free{font-size:13.5px;color:var(--muted);margin-top:14px}
+.photo{position:relative;aspect-ratio:1/1.02;background:linear-gradient(to top,#021a19 0,rgba(2,26,25,.9) 14%,transparent 38%),#031f1d url("https://d335luupugsy2.cloudfront.net/cms/files/232302/1796580146/$pu483ratli") 73% 0 / auto 140% no-repeat}
+.plate{position:absolute;left:22px;bottom:20px;border-left:2px solid var(--gold);padding-left:14px}
+.plate b{display:block;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.1}
+.plate span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.ask{text-align:center;background:var(--bg-2);border-block:1px solid var(--line);padding:84px 0}
+.ask .quote{border:0;padding:0;max-width:22em;margin:0 auto 36px;font-size:clamp(26px,3vw,36px);color:var(--gold-2)}
+.ask .count{justify-content:center;margin-bottom:34px}
+.ask .count div{min-width:92px;padding:16px 10px}
+.ask .count b{font-size:46px}
+.about{padding:72px 0;text-align:center}
+.about p{max-width:38em;margin:auto;color:var(--muted);font-size:18px}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(1,12,11,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.modal.on{display:flex}
+.modal .card{width:min(520px,100%);padding:30px 28px 26px;background:linear-gradient(180deg,#0a3a35,#072b28);animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.modal h2{font-size:27px;padding-right:30px;margin-bottom:8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.modal input{padding:12px 13px}
+.modal .card .btn{margin-top:22px}
+.x{position:absolute;top:10px;right:12px;width:38px;height:38px;border:0;background:none;color:var(--muted);font-size:28px;line-height:1;cursor:pointer;border-radius:50%}
+.x:hover{color:var(--text);background:rgba(255,255,255,.06)}
+@media (max-width:920px){
+  .hero{padding:32px 0 48px}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .photo{order:-1;max-width:none;aspect-ratio:1/.8}
+  .facts{width:fit-content}
+  .ask{padding:60px 0}
+  .ask .count div{min-width:0;flex:1}
+  .ask .count b{font-size:34px}
+  .row{grid-template-columns:1fr}
+  .hero .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -164,7 +204,7 @@ footer img{height:30px;opacity:.85}
   <div class="wrap">
     <img src="https://d335luupugsy2.cloudfront.net/cms/files/232302/1738066179/$jbtjfo6zcmn" alt="Legado & Família Educação">
     <div class="live"><span class="dot"></span>Live gratuita · 15 de dezembro · 19h</div>
-    <a class="btn sm" href="#inscricao">Quero participar</a>
+    <button class="btn sm open" type="button">Faça sua inscrição</button>
   </div>
 </header>
 
@@ -172,114 +212,61 @@ footer img{height:30px;opacity:.85}
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="tag"><span class="dot"></span>Live gratuita e ao vivo</span>
+      <span class="tag"><span class="dot"></span>Live gratuita</span>
       <h1>A Jornada do Herói <em>na Sucessão</em></h1>
       <p class="lead">Toda jornada tem um vilão. Na história de uma empresa familiar, ele pode ser <strong>a sucessão que todos sabem que precisa acontecer, mas ninguém quer começar.</strong></p>
       <div class="facts">
         <div><small>Data</small><b>15 de dezembro</b></div>
-        <div><small>Horário</small><b>19h</b></div>
-        <div><small>Formato</small><b>Online</b></div>
+        <div><small>Horário</small><b>às 19h</b></div>
       </div>
-      <div class="count" aria-label="Tempo até a live">
-        <div><b id="d">00</b><span>dias</span></div>
-        <div><b id="h">00</b><span>horas</span></div>
-        <div><b id="m">00</b><span>min</span></div>
-        <div><b id="s">00</b><span>seg</span></div>
-      </div>
+      <button class="btn open" type="button">Faça sua inscrição</button>
+      <div class="free">Cadastre-se e participe gratuitamente!</div>
     </div>
-
-    <div class="card" id="inscricao">
-      <form id="f" novalidate>
-        <h2>Garanta a sua vaga</h2>
-        <p class="sub">Cadastre-se e participe gratuitamente. O link da live chega no seu e-mail.</p>
-        <label for="nome">Nome</label>
-        <input id="nome" name="name" type="text" autocomplete="name" placeholder="Seu nome completo" required>
-        <label for="email">E-mail</label>
-        <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required>
-        <label for="cel">Celular</label>
-        <input id="cel" name="mobile_phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" required>
-        <label for="cargo">Cargo</label>
-        <input id="cargo" name="job_title" type="text" autocomplete="organization-title" placeholder="Ex.: sócia, herdeiro, diretor" required>
-        <button class="btn" type="submit">Quero participar da live</button>
-        <div class="safe">Seus dados estão seguros e não serão compartilhados.</div>
-      </form>
-      <div class="ok" id="ok">
-        <b>Inscrição recebida</b>
-        <p>Esta é uma versão de demonstração do layout. Na versão final, o cadastro segue para o RD Station e a pessoa é levada para a página de agradecimento.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="strip">
-    <div class="wrap">
-      <div><b>100% gratuita</b><span>Basta se cadastrar para receber o link.</span></div>
-      <div><b>Ao vivo</b><span>Dia 15 de dezembro, às 19h, horário de Brasília.</span></div>
-      <div><b>Com Monique Pereira</b><span>CEO e fundadora da Legado & Família Educação.</span></div>
+    <div class="photo" role="img" aria-label="Monique Pereira">
+      <div class="plate"><b>Monique Pereira</b><span>CEO e fundadora da Legado & Família Educação</span></div>
     </div>
   </div>
 </div>
 
-<section>
-  <div class="wrap villain">
-    <div class="rv">
-      <div class="eyebrow">O ponto de partida</div>
-      <h2 class="t">Toda família empresária tem uma história. <em>Poucas escolhem o próximo capítulo.</em></h2>
-      <p>A sucessão raramente trava por falta de patrimônio ou de competência. Ela trava porque é a conversa que ninguém quer iniciar. E enquanto a conversa não acontece, o tempo decide no lugar da família.</p>
-    </div>
-    <div class="quote rv">
-      Que decisão você pode tomar hoje para mudar essa história em 2027?
-      <small>A pergunta que guia a live</small>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="eyebrow rv">O que você vai ver</div>
-    <h2 class="t rv">Uma hora para olhar a sucessão <em>como protagonista,</em> não como espectador.</h2>
-    <div class="topics">
-      <div class="topic rv"><i>01</i><h3>Quem é o vilão da sua história</h3><p>Por que a sucessão é adiada mesmo quando todos sabem que ela precisa acontecer, e o que esse silêncio custa.</p></div>
-      <div class="topic rv"><i>02</i><h3>Os papéis de cada um na jornada</h3><p>Fundador, herdeiros, sócios e profissionais: o que se espera de cada um e onde os conflitos costumam nascer.</p></div>
-      <div class="topic rv"><i>03</i><h3>Histórias reais de famílias empresárias</h3><p>Casos conhecidos de empresas familiares e o que eles ensinam sobre preparar, ou não preparar, a próxima geração.</p></div>
-      <div class="topic rv"><i>04</i><h3>O primeiro passo para 2027</h3><p>Uma decisão concreta para sair da live com o começo do caminho desenhado.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="host">
-  <div class="wrap host-grid">
-    <div class="photo rv" role="img" aria-label="Monique Pereira"></div>
-    <div class="rv">
-      <div class="eyebrow">Quem conduz</div>
-      <h2 class="t">Monique <em>Pereira</em></h2>
-      <div class="role">CEO e fundadora da Legado & Família Educação</div>
-      <p>À frente da Legado & Família, Monique dedica o seu trabalho a preparar membros de empresas familiares e profissionais que desejam assumir o protagonismo no universo da sucessão.</p>
-      <p>Na live, ela conduz uma experiência de conhecimento, estratégia e transformação, com linguagem direta e exemplos do dia a dia de quem vive a empresa familiar por dentro.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow rv">Para quem é</div>
-    <h2 class="t rv">Feita para quem vive a empresa familiar <em>por dentro.</em></h2>
-    <div class="who rv">
-      <div><h3>Fundadores e sócios</h3><p>Que construíram o negócio e querem que ele continue forte na próxima geração.</p></div>
-      <div><h3>Herdeiros e sucessores</h3><p>Que sabem que o momento vai chegar e querem estar preparados para ele.</p></div>
-      <div><h3>Profissionais de sucessão</h3><p>Conselheiros, advogados e consultores que acompanham famílias empresárias.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="final">
+<section class="ask">
   <div class="wrap rv">
-    <div class="eyebrow">15 de dezembro · 19h · online</div>
-    <h2 class="t">A próxima decisão da sua história <em>pode começar aqui.</em></h2>
-    <p>A participação é gratuita. Cadastre-se para receber o link de acesso.</p>
-    <a class="btn" href="#inscricao">Quero participar da live</a>
+    <p class="quote">Que decisão você pode tomar hoje para mudar essa história em 2027?</p>
+    <div class="count" aria-label="Tempo até a live">
+      <div><b id="d">00</b><span>dias</span></div>
+      <div><b id="h">00</b><span>horas</span></div>
+      <div><b id="m">00</b><span>minutos</span></div>
+      <div><b id="s">00</b><span>segundos</span></div>
+    </div>
+    <button class="btn open" type="button">Faça sua inscrição</button>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap rv">
+    <p>Uma experiência de conhecimento, estratégia e transformação dedicada aos membros de empresas familiares e aos profissionais que desejam assumir o protagonismo no universo da sucessão.</p>
   </div>
 </section>
 </main>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <button class="x" type="button" aria-label="Fechar">×</button>
+    <form id="f" novalidate>
+      <h2 id="mt">Cadastre-se e participe gratuitamente!</h2>
+      <div class="row">
+        <div><label for="nome">Nome</label><input id="nome" name="name" type="text" autocomplete="name" required></div>
+        <div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="cel">Celular</label><input id="cel" name="mobile_phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        <div><label for="cargo">Cargo</label><input id="cargo" name="job_title" type="text" autocomplete="organization-title" required></div>
+      </div>
+      <button class="btn" type="submit">Inscrever-se</button>
+    </form>
+    <div class="ok" id="ok">
+      <b>Inscrição recebida</b>
+      <p>Esta é uma versão de demonstração do layout. Na versão final, o cadastro segue para o RD Station e a pessoa é levada para a página de agradecimento.</p>
+    </div>
+  </div>
+</div>
 
 <footer>
   <div class="wrap">
@@ -300,6 +287,12 @@ footer img{height:30px;opacity:.85}
     document.getElementById("s").textContent = p(Math.floor(t%6e4/1e3));
   }
   tick(); setInterval(tick,1000);
+
+  var modal=document.getElementById("modal");
+  function show(v){modal.classList.toggle("on",v);modal.setAttribute("aria-hidden",!v);document.body.style.overflow=v?"hidden":"";if(v){var i=document.getElementById("nome");if(i&&i.offsetParent)i.focus();}}
+  document.querySelectorAll(".open").forEach(function(b){b.addEventListener("click",function(){show(true)})});
+  modal.addEventListener("click",function(e){if(e.target===modal||e.target.classList.contains("x"))show(false)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")show(false)});
 
   var f = document.getElementById("f");
   f.addEventListener("submit",function(e){
