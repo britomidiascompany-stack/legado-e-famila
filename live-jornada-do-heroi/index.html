@@ -216,6 +216,37 @@ h1{font-size:clamp(32px,3.9vw,50px);margin:20px 0 18px}
   .plate b{font-size:11px}.plate span{font-size:10px}
 }
 @media (prefers-reduced-motion:reduce){.plate{animation:none}}
+
+/* v4: chips delicados, contador no topo, pop-up em uma coluna */
+.photo{aspect-ratio:4/3;background:url("img/monique.jpg") center / cover no-repeat;margin-right:-40px}
+.chip{position:absolute;display:flex;align-items:center;gap:10px;padding:8px 13px 8px 9px;border:1px solid rgba(214,174,105,.32);border-radius:10px;background:rgba(6,14,13,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 14px 30px -16px rgba(0,0,0,.9);animation:float 5s ease-in-out infinite}
+.chip i{flex:none;width:22px;height:22px;border-radius:6px;background:linear-gradient(160deg,var(--gold-2),var(--gold-3));position:relative}
+.chip i::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#1a1407}
+.chip i.r{background:rgba(229,72,77,.16);border:1px solid rgba(229,72,77,.5)}
+.chip i.r::after{background:#e5484d;inset:6px}
+.chip small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);line-height:1.3}
+.chip span{display:block;font-size:11.5px;line-height:1.3;color:var(--text);white-space:nowrap}
+.c1{left:54%;top:67%}
+.c2{left:9%;top:15%;animation-delay:-2.4s;animation-duration:6s}
+.chip::before{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(214,174,105,.2)}
+.c1::before{left:-14px;top:50%;margin-top:-3px}
+.c2::before{right:-14px;top:50%;margin-top:-3px}
+@keyframes float{0%,100%{transform:translateY(-5px)}50%{transform:translateY(5px)}}
+.hero .count{margin-top:26px;gap:8px}
+.hero .count div{min-width:62px;padding:9px 6px;border-radius:8px}
+.hero .count b{font-size:28px}
+.hero .count span{font-size:9.5px}
+.ask .quote{margin-bottom:30px}
+.modal .card{width:min(400px,100%)}
+.row{grid-template-columns:1fr}
+@media (max-width:920px){
+  .photo{aspect-ratio:4/3;margin:-12px -18px 0}
+  .chip{padding:6px 10px 6px 7px;gap:8px}.chip i{width:18px;height:18px}.chip i::after{inset:6px}
+  .chip small{font-size:8.5px}.chip span{font-size:10px}
+  .c1{left:auto;right:6%;top:70%}.c2{left:5%;top:8%}
+  .hero .count div{flex:1;min-width:0}
+}
+@media (prefers-reduced-motion:reduce){.chip{animation:none}}
 </style>
 </head>
 <body>
@@ -241,9 +272,16 @@ h1{font-size:clamp(32px,3.9vw,50px);margin:20px 0 18px}
       </div>
       <button class="btn open" type="button">Faça sua inscrição</button>
       <div class="free">Cadastre-se e participe gratuitamente!</div>
+      <div class="count" aria-label="Tempo até a live">
+        <div><b id="d">00</b><span>dias</span></div>
+        <div><b id="h">00</b><span>horas</span></div>
+        <div><b id="m">00</b><span>minutos</span></div>
+        <div><b id="s">00</b><span>segundos</span></div>
+      </div>
     </div>
     <div class="photo" role="img" aria-label="Monique Pereira">
-      <div class="plate"><b>Monique Pereira</b><span>CEO e fundadora da Legado & Família Educação</span></div>
+      <div class="chip c1"><i></i><div><small>Monique Pereira</small><span>CEO e fundadora da Legado & Família Educação</span></div></div>
+      <div class="chip c2"><i class="r"></i><div><small>Live gratuita</small><span>15 de dezembro, às 19h</span></div></div>
     </div>
   </div>
 </div>
@@ -251,12 +289,6 @@ h1{font-size:clamp(32px,3.9vw,50px);margin:20px 0 18px}
 <section class="ask">
   <div class="wrap rv">
     <p class="quote">Que decisão você pode tomar hoje para mudar essa história em 2027?</p>
-    <div class="count" aria-label="Tempo até a live">
-      <div><b id="d">00</b><span>dias</span></div>
-      <div><b id="h">00</b><span>horas</span></div>
-      <div><b id="m">00</b><span>minutos</span></div>
-      <div><b id="s">00</b><span>segundos</span></div>
-    </div>
     <button class="btn open" type="button">Faça sua inscrição</button>
   </div>
 </section>
