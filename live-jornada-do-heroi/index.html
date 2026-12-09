@@ -377,8 +377,7 @@ h1{font-size:clamp(32px,3.9vw,50px);margin:20px 0 18px}
       if(!ok && !bad) bad = i;
     });
     if(bad){bad.focus();return;}
-    f.style.display="none";
-    document.getElementById("ok").style.display="block";
+    location.href="obrigado/";
   });
 
   if("IntersectionObserver" in window){
