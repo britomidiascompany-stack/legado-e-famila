@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Live gratuita: A Jornada do Herói na Sucessão | Legado & Família</title>
+<meta name="description" content="Live gratuita com Monique Pereira, dia 15 de dezembro às 19h. Para membros de empresas familiares e profissionais de sucessão.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#021a19;
+  --bg-2:#04211f;
+  --panel:#072b28;
+  --green:#0b6156;
+  --gold:#d6ae69;
+  --gold-2:#f0d9a6;
+  --gold-3:#a8803f;
+  --text:#f4f1ea;
+  --muted:#a9bab6;
+  --line:rgba(214,174,105,.22);
+  --serif:"Cormorant Garamond", Georgia, serif;
+  --sans:"Manrope", system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+em{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--gold)}
+
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:rgba(2,26,25,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.bar img{height:34px;width:auto}
+.live{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,var(--gold-2),var(--gold) 55%,var(--gold-3));color:#1a1407;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:14px 22px;border-radius:6px;border:0;cursor:pointer;transition:transform .2s, box-shadow .2s;box-shadow:0 10px 30px -12px rgba(214,174,105,.7)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(214,174,105,.85)}
+.btn.sm{padding:11px 18px;font-size:12px}
+
+/* hero */
+.hero{position:relative;padding:72px 0 0;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(900px 520px at 78% 18%,rgba(11,97,86,.55),transparent 65%),
+  radial-gradient(600px 400px at 8% 0%,rgba(214,174,105,.10),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);background:rgba(214,174,105,.06)}
+h1{font-family:var(--sans);font-weight:600;font-size:clamp(38px,5.2vw,66px);line-height:1.04;letter-spacing:-.025em;margin:22px 0 22px}
+h1 em{font-size:1.1em;letter-spacing:-.01em}
+.lead{font-size:19px;color:var(--muted);max-width:33em}
+.lead strong{color:var(--text);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin:34px 0 30px;border:1px solid var(--line);border-radius:10px;overflow:hidden;width:fit-content;max-width:100%}
+.facts div{padding:14px 24px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.facts b{font-weight:600;font-size:17px;white-space:nowrap}
+.count{display:flex;gap:10px;align-items:stretch}
+.count div{min-width:72px;text-align:center;padding:12px 8px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);border-radius:10px}
+.count b{display:block;font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;color:var(--gold-2);font-variant-numeric:tabular-nums}
+.count span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* cartão do formulário */
+.card{position:relative;background:linear-gradient(180deg,rgba(11,97,86,.30),rgba(7,43,40,.92));border:1px solid var(--line);border-radius:18px;padding:34px 32px 30px;box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.card::before{content:"";position:absolute;inset:-1px;border-radius:18px;padding:1px;background:linear-gradient(160deg,var(--gold),transparent 38%,transparent 62%,rgba(214,174,105,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.card h2{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.1;margin-bottom:6px}
+.card p.sub{font-size:14.5px;color:var(--muted);margin-bottom:22px}
+label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+input{width:100%;background:rgba(2,26,25,.75);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:14px 15px;font:inherit;font-size:16px;color:var(--text);transition:border-color .2s, box-shadow .2s}
+input::placeholder{color:#62807a}
+input:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,174,105,.18)}
+.card .btn{width:100%;margin-top:24px;padding:17px 22px;font-size:14px}
+.safe{display:flex;gap:8px;align-items:center;justify-content:center;font-size:12.5px;color:var(--muted);margin-top:14px}
+.ok{display:none;text-align:center;padding:26px 6px}
+.ok b{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--gold-2);display:block;margin-bottom:8px}
+.ok p{color:var(--muted);font-size:15px}
+
+/* faixa */
+.strip{margin-top:76px;border-block:1px solid var(--line);background:var(--bg-2)}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip div{padding:26px 28px;border-right:1px solid var(--line)}
+.strip div:first-child{padding-left:0}
+.strip div:last-child{border-right:0}
+.strip b{font-family:var(--serif);font-size:25px;font-weight:600;color:var(--gold-2);display:block;line-height:1.15}
+.strip span{font-size:14.5px;color:var(--muted)}
+
+section{padding:104px 0}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+h2.t{font-weight:600;font-size:clamp(30px,3.6vw,46px);line-height:1.1;letter-spacing:-.02em;max-width:17em}
+h2.t em{font-size:1.1em}
+
+/* vilão */
+.villain{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.villain p{color:var(--muted);margin-top:20px;font-size:18px}
+.quote{border-left:2px solid var(--gold);padding:6px 0 6px 26px;font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.25;color:var(--text)}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:18px}
+
+/* tópicos */
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:48px}
+.topic{background:var(--panel);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:30px;transition:border-color .25s, transform .25s}
+.topic:hover{border-color:var(--line);transform:translateY(-3px)}
+.topic i{font-family:var(--serif);font-style:italic;font-size:40px;line-height:1;color:var(--gold);display:block;margin-bottom:14px}
+.topic h3{font-size:20px;font-weight:600;line-height:1.3;margin-bottom:8px}
+.topic p{color:var(--muted);font-size:16px}
+
+/* monique */
+.host{background:var(--bg-2);border-block:1px solid var(--line)}
+.host-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:18px;border:1px solid var(--line);background:#031f1d url("https://d335luupugsy2.cloudfront.net/cms/files/232302/1796580146/$pu483ratli") 78% center / auto 100% no-repeat;box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.host p{color:var(--muted);margin-top:18px;font-size:18px}
+.host .role{color:var(--gold);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-top:10px}
+
+/* para quem */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.who div{padding:32px 30px;border-right:1px solid var(--line)}
+.who div:last-child{border-right:0}
+.who h3{font-family:var(--serif);font-size:27px;font-weight:600;line-height:1.15;margin-bottom:10px;color:var(--gold-2)}
+.who p{color:var(--muted);font-size:16px}
+
+/* cta final */
+.final{text-align:center;position:relative;isolation:isolate}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(700px 380px at 50% 60%,rgba(11,97,86,.5),transparent 70%)}
+.final h2.t{margin-inline:auto}
+.final p{color:var(--muted);margin:18px auto 32px;max-width:32em}
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:30px;opacity:.85}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:920px){
+  body{font-size:16px}
+  .wrap{width:min(1160px,100% - 36px)}
+  .live{display:none}
+  .hero{padding-top:44px}
+  .hero-grid,.villain,.host-grid{grid-template-columns:1fr;gap:40px}
+  .topics,.who{grid-template-columns:1fr}
+  .who div{border-right:0;border-bottom:1px solid var(--line)}
+  .who div:last-child{border-bottom:0}
+  .strip .wrap{grid-template-columns:1fr}
+  .strip div{border-right:0;border-bottom:1px solid var(--line);padding:20px 0}
+  .strip div:last-child{border-bottom:0}
+  section{padding:72px 0}
+  .facts{grid-template-columns:1fr 1fr 1fr;width:100%}
+  .facts div{padding:12px 12px}
+  .facts b{font-size:15px}
+  .count div{flex:1;min-width:0}
+  .count b{font-size:32px}
+  .card{padding:28px 22px 24px}
+  .quote{font-size:25px}
+  .photo{max-width:420px}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.dot{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <img src="https://d335luupugsy2.cloudfront.net/cms/files/232302/1738066179/$jbtjfo6zcmn" alt="Legado & Família Educação">
+    <div class="live"><span class="dot"></span>Live gratuita · 15 de dezembro · 19h</div>
+    <a class="btn sm" href="#inscricao">Quero participar</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag"><span class="dot"></span>Live gratuita e ao vivo</span>
+      <h1>A Jornada do Herói <em>na Sucessão</em></h1>
+      <p class="lead">Toda jornada tem um vilão. Na história de uma empresa familiar, ele pode ser <strong>a sucessão que todos sabem que precisa acontecer, mas ninguém quer começar.</strong></p>
+      <div class="facts">
+        <div><small>Data</small><b>15 de dezembro</b></div>
+        <div><small>Horário</small><b>19h</b></div>
+        <div><small>Formato</small><b>Online</b></div>
+      </div>
+      <div class="count" aria-label="Tempo até a live">
+        <div><b id="d">00</b><span>dias</span></div>
+        <div><b id="h">00</b><span>horas</span></div>
+        <div><b id="m">00</b><span>min</span></div>
+        <div><b id="s">00</b><span>seg</span></div>
+      </div>
+    </div>
+
+    <div class="card" id="inscricao">
+      <form id="f" novalidate>
+        <h2>Garanta a sua vaga</h2>
+        <p class="sub">Cadastre-se e participe gratuitamente. O link da live chega no seu e-mail.</p>
+        <label for="nome">Nome</label>
+        <input id="nome" name="name" type="text" autocomplete="name" placeholder="Seu nome completo" required>
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required>
+        <label for="cel">Celular</label>
+        <input id="cel" name="mobile_phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" required>
+        <label for="cargo">Cargo</label>
+        <input id="cargo" name="job_title" type="text" autocomplete="organization-title" placeholder="Ex.: sócia, herdeiro, diretor" required>
+        <button class="btn" type="submit">Quero participar da live</button>
+        <div class="safe">Seus dados estão seguros e não serão compartilhados.</div>
+      </form>
+      <div class="ok" id="ok">
+        <b>Inscrição recebida</b>
+        <p>Esta é uma versão de demonstração do layout. Na versão final, o cadastro segue para o RD Station e a pessoa é levada para a página de agradecimento.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><b>100% gratuita</b><span>Basta se cadastrar para receber o link.</span></div>
+      <div><b>Ao vivo</b><span>Dia 15 de dezembro, às 19h, horário de Brasília.</span></div>
+      <div><b>Com Monique Pereira</b><span>CEO e fundadora da Legado & Família Educação.</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap villain">
+    <div class="rv">
+      <div class="eyebrow">O ponto de partida</div>
+      <h2 class="t">Toda família empresária tem uma história. <em>Poucas escolhem o próximo capítulo.</em></h2>
+      <p>A sucessão raramente trava por falta de patrimônio ou de competência. Ela trava porque é a conversa que ninguém quer iniciar. E enquanto a conversa não acontece, o tempo decide no lugar da família.</p>
+    </div>
+    <div class="quote rv">
+      Que decisão você pode tomar hoje para mudar essa história em 2027?
+      <small>A pergunta que guia a live</small>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow rv">O que você vai ver</div>
+    <h2 class="t rv">Uma hora para olhar a sucessão <em>como protagonista,</em> não como espectador.</h2>
+    <div class="topics">
+      <div class="topic rv"><i>01</i><h3>Quem é o vilão da sua história</h3><p>Por que a sucessão é adiada mesmo quando todos sabem que ela precisa acontecer, e o que esse silêncio custa.</p></div>
+      <div class="topic rv"><i>02</i><h3>Os papéis de cada um na jornada</h3><p>Fundador, herdeiros, sócios e profissionais: o que se espera de cada um e onde os conflitos costumam nascer.</p></div>
+      <div class="topic rv"><i>03</i><h3>Histórias reais de famílias empresárias</h3><p>Casos conhecidos de empresas familiares e o que eles ensinam sobre preparar, ou não preparar, a próxima geração.</p></div>
+      <div class="topic rv"><i>04</i><h3>O primeiro passo para 2027</h3><p>Uma decisão concreta para sair da live com o começo do caminho desenhado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="host">
+  <div class="wrap host-grid">
+    <div class="photo rv" role="img" aria-label="Monique Pereira"></div>
+    <div class="rv">
+      <div class="eyebrow">Quem conduz</div>
+      <h2 class="t">Monique <em>Pereira</em></h2>
+      <div class="role">CEO e fundadora da Legado & Família Educação</div>
+      <p>À frente da Legado & Família, Monique dedica o seu trabalho a preparar membros de empresas familiares e profissionais que desejam assumir o protagonismo no universo da sucessão.</p>
+      <p>Na live, ela conduz uma experiência de conhecimento, estratégia e transformação, com linguagem direta e exemplos do dia a dia de quem vive a empresa familiar por dentro.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow rv">Para quem é</div>
+    <h2 class="t rv">Feita para quem vive a empresa familiar <em>por dentro.</em></h2>
+    <div class="who rv">
+      <div><h3>Fundadores e sócios</h3><p>Que construíram o negócio e querem que ele continue forte na próxima geração.</p></div>
+      <div><h3>Herdeiros e sucessores</h3><p>Que sabem que o momento vai chegar e querem estar preparados para ele.</p></div>
+      <div><h3>Profissionais de sucessão</h3><p>Conselheiros, advogados e consultores que acompanham famílias empresárias.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap rv">
+    <div class="eyebrow">15 de dezembro · 19h · online</div>
+    <h2 class="t">A próxima decisão da sua história <em>pode começar aqui.</em></h2>
+    <p>A participação é gratuita. Cadastre-se para receber o link de acesso.</p>
+    <a class="btn" href="#inscricao">Quero participar da live</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="https://d335luupugsy2.cloudfront.net/cms/files/232302/1738066179/$jbtjfo6zcmn" alt="Legado & Família Educação">
+    <span>Legado & Família Educação · Uma experiência de conhecimento, estratégia e transformação.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var end = new Date("2026-12-15T19:00:00-03:00").getTime();
+  var p = function(n){return String(n).padStart(2,"0")};
+  function tick(){
+    var t = Math.max(0, end - Date.now());
+    document.getElementById("d").textContent = p(Math.floor(t/864e5));
+    document.getElementById("h").textContent = p(Math.floor(t%864e5/36e5));
+    document.getElementById("m").textContent = p(Math.floor(t%36e5/6e4));
+    document.getElementById("s").textContent = p(Math.floor(t%6e4/1e3));
+  }
+  tick(); setInterval(tick,1000);
+
+  var f = document.getElementById("f");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var bad = null;
+    f.querySelectorAll("input").forEach(function(i){
+      var ok = i.value.trim() && (i.type!=="email" || /.+@.+\..+/.test(i.value));
+      i.style.borderColor = ok ? "" : "#e5484d";
+      if(!ok && !bad) bad = i;
+    });
+    if(bad){bad.focus();return;}
+    f.style.display="none";
+    document.getElementById("ok").style.display="block";
+  });
+
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")});
+})();
+</script>
+</body>
+</html>
