@@ -18,6 +18,7 @@ h1 em{color:#d6ae69}
 h2{font-weight:500;font-size:19px;margin:0 0 14px}
 p{color:#a9bab6;font-size:16px;line-height:1.6;max-width:420px;margin:0 auto 28px}
 a.btn{display:inline-block;background:linear-gradient(180deg,#f0d9a6,#d6ae69 55%,#a8803f);color:#1a1407;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:17px 30px;border-radius:6px;box-shadow:0 14px 30px -14px rgba(214,174,105,.7)}
+p.auto{font-size:13px;margin:22px auto 0}
 </style>
 </head>
 <body>
@@ -26,6 +27,8 @@ a.btn{display:inline-block;background:linear-gradient(180deg,#f0d9a6,#d6ae69 55%
 <h1><em>Obrigado!</em></h1>
 <h2>Sua inscrição foi concluída</h2>
 <p>Entre no nosso grupo do WhatsApp e acompanhe todas as nossas novidades.</p>
-<a class="btn" href="https://chat.whatsapp.com/JHI6K55JyVIDkbQnpZ3QQP" target="_blank" rel="noopener">Entrar no grupo</a>
+<a class="btn" id="grupo" href="https://chat.whatsapp.com/JHI6K55JyVIDkbQnpZ3QQP">Entrar no grupo</a>
+<p class="auto">Você será direcionado para o grupo em instantes.</p>
+<script>setTimeout(function(){location.href=document.getElementById("grupo").href},2000);</script>
 </body>
 </html>
