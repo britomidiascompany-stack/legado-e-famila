@@ -247,6 +247,27 @@ h1{font-size:clamp(32px,3.9vw,50px);margin:20px 0 18px}
   .hero .count div{flex:1;min-width:0}
 }
 @media (prefers-reduced-motion:reduce){.chip{animation:none}}
+
+/* v5: primeira dobra no celular */
+@media (max-width:920px){
+  .bar .wrap{height:58px}
+  .bar img{height:28px}
+  .hero{padding:0 0 40px}
+  .hero::before{background:none}
+  .photo{aspect-ratio:1.55/1;margin:0 -18px;background-position:center 22%;background-size:cover}
+  .hero-grid>div:first-child{margin-top:-18px}
+  .hero .tag{display:none}
+  h1{font-size:29px;margin:0 0 10px}
+  .lead{font-size:15px;line-height:1.5}
+  .facts{margin:14px 0 14px;border-radius:8px}
+  .facts div{padding:7px 14px}
+  .facts small{font-size:9.5px;margin:0}
+  .facts b{font-size:14px}
+  .hero .btn{padding:15px 20px}
+  .free{margin-top:10px;font-size:12.5px;text-align:center}
+  .hero .count{margin-top:18px}
+  .c1{top:66%;right:4%}.c2{top:9%;left:4%}
+}
 </style>
 </head>
 <body>
